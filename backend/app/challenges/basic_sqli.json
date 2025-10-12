@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "title": "Basic SQL Injection",
+  "category": "Web",
+  "difficulty": "Easy",
+  "description": "Bypass the login form using SQL Injection.",
+  "flag": "flag{sqli_master}",
+  "hints": {
+    "1": "Think about how login queries are structured.",
+    "2": "What happens if you break the query with special characters?",
+    "3": "Try using OR conditions like always-true logic."
+  }
+}
