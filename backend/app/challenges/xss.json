@@ -1,0 +1,13 @@
+{
+  "id": 3,
+  "title": "Basic XSS",
+  "category": "Web",
+  "difficulty": "Easy",
+  "description": "Find a way to execute JS in input field.",
+  "flag": "flag{xss_master}",
+  "hints": {
+    "1": "Think about input rendering in browser",
+    "2": "What happens if HTML is not escaped?",
+    "3": "Try script injection"
+  }
+}
