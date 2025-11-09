@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.routes.challenge_routes import router as challenge_router
 
+from app.routes.hint_routes import router as hint_router
+
 app = FastAPI(title="CTF Coach API")
 
 app.add_middleware(
@@ -14,6 +16,7 @@ app.add_middleware(
 )
 
 app.include_router(challenge_router)
+app.include_router(hint_router)
 
 
 @app.get("/")
