@@ -1,0 +1,13 @@
+{
+  "id": 2,
+  "title": "Broken Hash Verification",
+  "category": "Crypto",
+  "difficulty": "Easy",
+  "description": "A system verifies passwords using a weak hashing method. Your goal is to understand what is wrong with the implementation and recover the original password.",
+  "flag": "flag{hashes_are_not_encryption}",
+  "hints": {
+    "1": "What happens when weak hashing is used?",
+    "2": "Try to think about MD5/SHA1 weaknesses.",
+    "3": "Can hashes be reversed or guessed?"
+  }
+}
